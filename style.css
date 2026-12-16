@@ -1,0 +1,378 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    color: #333;
+    text-align: center;
+}
+
+h1 {
+    background-color: #6288a0;
+    color: white;
+    padding: 25px;
+    font-size: 35px;
+}
+
+p {
+    margin-top: 30px;
+    font-size: 20px;
+    color: #555;
+}
+
+h2 {
+    margin-top: 40px;
+    margin-bottom: 25px;
+    color: #805040;
+    font-size: 28px;
+}
+
+/* HORIZONTAL FOOD MENU */
+
+.menu {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: nowrap !important;
+    gap: 25px;
+    width: 100%;
+    overflow-x: auto;
+    padding: 20px;
+}
+
+.food-card {
+    display: inline-block;
+    flex-shrink: 0;
+    width: 250px;
+    text-align: center;
+}
+
+.food-image {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.food-card h3 {
+    color: #963070;
+    margin-bottom: 10px;
+}
+
+.food-card p {
+    color: #dd7da5;
+    margin: 10px;
+    font-weight: bold;
+}
+
+button {
+    background-color: #cf767e;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #80543f;
+}
+.food-image {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    display: block;
+}
+/* HORIZONTAL FOOD MENU */
+
+.menu {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: nowrap !important;
+    gap: 25px;
+    width: 100%;
+    overflow-x: auto;
+    padding: 20px;
+}
+
+.food-card {
+    display: inline-block;
+    flex-shrink: 0;
+    width: 250px;
+    text-align: center;
+}
+
+
+.food-image {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+/* HORIZONTAL FOOD MENU */
+
+.menu {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: nowrap !important;
+    gap: 25px;
+    width: 100%;
+    overflow-x: auto;
+    padding: 20px;
+}
+
+.food-card {
+    display: inline-block;
+    flex-shrink: 0;
+    width: 250px;
+    text-align: center;
+}
+
+/* Maryam's Yum Hub - Pink Theme */
+
+body {
+    background-color: #FFF8FA;
+    color: #654B52;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+h1, h2, h3 {
+    color: #A75F78;
+}
+
+button {
+    background-color: #EAB8C8;
+    color: #654B52;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #D994AC;
+    transform: translateY(-2px);
+}
+
+.food-card {
+    background-color: #FFFFFF;
+    border: 1px solid #F5DCE4;
+    border-radius: 18px;
+    padding: 18px;
+    box-shadow: 0 4px 15px rgba(180, 120, 140, 0.10);
+}
+
+input, textarea {
+    border: 1px solid #E8C5D1;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: #FFFFFF;
+    color: #654B52;
+}
+
+/* Homepage Welcome Section */
+
+.hero {
+    background: linear-gradient(135deg, #FFF0F4, #FFF9F5);
+    padding: 55px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    border-radius: 25px;
+    margin: 25px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.welcome {
+    color: #BD8295;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    color: #754D59;
+    margin: 15px 0;
+}
+
+.hero-description {
+    color: #896F76;
+    line-height: 1.8;
+    max-width: 450px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 430px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+@media (max-width: 700px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-image img {
+        height: 220px;
+    }
+}
+
+/* Navigation Bar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5%;
+    background-color: #FFF0F4;
+    border-bottom: 1px solid #F3DCE4;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.navbar h2 {
+    color: #A75F78;
+    margin: 0;
+}
+
+.nav-links {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: #805968;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #D18AA2;
+}
+.special-price {
+    color: #A75F78;
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+/* Why Choose Us Section */
+
+.why-us {
+    text-align: center;
+    padding: 45px 7%;
+    background-color: #FFF0F4;
+    margin: 30px 0;
+}
+
+.why-us h2 {
+    color: #A75F78;
+    font-size: 30px;
+}
+
+.why-subtitle {
+    color: #896F76;
+    margin-bottom: 30px;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 18px;
+    width: 220px;
+    box-shadow: 0 4px 15px rgba(180, 120, 140, 0.10);
+}
+
+.feature-card h3 {
+    color: #A75F78;
+}
+
+.feature-card p {
+    color: #896F76;
+    line-height: 1.6;
+}
+
+/* Why Choose Us Section */
+
+.why-us {
+    text-align: center;
+    padding: 45px 7%;
+    background-color: #FFF0F4;
+    margin: 30px 0;
+}
+
+.why-us h2 {
+    color: #A75F78;
+    font-size: 30px;
+}
+
+.why-subtitle {
+    color: #896F76;
+    margin-bottom: 30px;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 18px;
+    width: 220px;
+    box-shadow: 0 4px 15px rgba(180, 120, 140, 0.10);
+}
+
+.feature-card h3 {
+    color: #A75F78;
+}
+
+.feature-card p {
+    color: #896F76;
+    line-height: 1.6;
+}
+#cart-count {
+    background-color: #A75F78;
+    color: white;
+    border-radius: 50%;
+    padding: 3px 8px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-left: 4px;
+}

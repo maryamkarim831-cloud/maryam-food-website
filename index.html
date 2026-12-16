@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Ordering System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+
+    <h2>Maryam's Yum Hub ♡</h2>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+       <a href="cart.html" class="cart-link">
+    My Cart 🛒 <span id="cart-count">0</span>
+</a>
+    </div>
+
+</nav>
+
+    <h1>Maryam's Yum Hub ♡</h1>
+<p>Good Food, Happy Mood!</p>
+
+    <h2>Our Food Menu</h2>
+<button onclick="window.location.href='cart.html'">
+    View Cart
+</button>
+
+<section class="hero">
+
+    
+<div class="hero-content">
+    <p class="welcome">♡ TODAY'S SPECIAL ♡</p>
+
+    <h1>Beef Burger</h1>
+
+    <p class="hero-description">
+        Enjoy our delicious Beef Burger!
+        Fresh, tasty and made to satisfy your cravings.
+    </p>
+
+    <h2 class="special-price">Only Rs. 800</h2>
+
+    <button onclick="document.querySelector('.menu').scrollIntoView({behavior:'smooth'})">
+        Order Now ♡
+    </button>
+</div>
+
+
+    <div class="hero-image">
+        <img src="images/beef burger.jpg" alt="Delicious Beef Burger">
+    </div>
+
+</section>
+
+    
+<section class="why-us" id="about">
+
+    <h2>Why Choose Us? ♡</h2>
+    <p class="why-subtitle">A little more love in every order!</p>
+
+    <div class="features">
+
+        <div class="feature-card">
+            <h3>♡ Fresh & Tasty</h3>
+            <p>Delicious food to make your day better.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>♡ Easy Ordering</h3>
+            <p>Order your favourite food in just a few clicks.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>♡ Made with Love</h3>
+            <p>Every meal comes with a little extra care.</p>
+        </div>
+
+    </div>
+
+</section>
+<div class="menu">
+
+
+<section class="why-us" id="about">
+
+    <h2>Why Choose Us? ♡</h2>
+    <p class="why-subtitle">A little more love in every order!</p>
+
+    <div class="features">
+
+        <div class="feature-card">
+            <h3>♡ Fresh & Tasty</h3>
+            <p>Delicious food to make your day better.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>♡ Easy Ordering</h3>
+            <p>Order your favourite food in just a few clicks.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>♡ Made with Love</h3>
+            <p>Every meal comes with a little extra care.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+</div>
+        
+        </div>
+<div class="food-card">
+    <img src="images/beef burger.jpg" class="food-image">
+    <h3>Beef Burger</h3>
+    <p>Rs. 800</p>
+    <button onclick="addToCart('beef Burger', 800)">
+    Add to Cart
+</button>
+
+        </div>
+<div class="food-card">
+    <img src="images/pizza.jpg" class="food-image">
+    <h3>pizza</h3>
+    <p>Rs. 800</p>
+<button onclick="addToCart('pizza', 900)">
+    Add to Cart
+</button>
+</div>
+        <div class="food-card">
+            <img src="images/Crinkle cut fries.jpg" class="food-image">
+            <h3>Crinkle cut fries</h3>
+            <p>Rs. 350</p>
+            <button onclick="addToCart('Crinkle cut fries', 350)">
+    Add to Cart
+</button>
+        </div>
+
+        <div class="food-card">
+            <img src="images/Pepsi (345ml).jpg" class="food-image">
+            <h3>Pepsi (345ml) </h3>
+            <p>Rs. 150</p>
+           <button onclick="addToCart('Pepsi (345ml)', 150)">
+    Add to Cart
+</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
