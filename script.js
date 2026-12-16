@@ -41,7 +41,7 @@ function displayCart() {
             img.src = "images/pizza.jpg";
         } else if (item.name === "Crinkle cut fries") {
             img.src = "images/Crinkle cut fries.jpg";
-        } else if (item.name === "pepsi") {
+        } else if (item.name === "Pepsi") {
             img.src = "images/Pepsi (345ml).jpg";
         }
 
