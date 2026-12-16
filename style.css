@@ -13,7 +13,7 @@ body {
 }
 
 h1 {
-    background-color: #6288a0;
+    background-color: #16362e;
     color: white;
     padding: 25px;
     font-size: 35px;
@@ -274,7 +274,7 @@ input, textarea {
 }
 
 .nav-links a:hover {
-    color: #D18AA2;
+    color: #d1af8a;
 }
 .special-price {
     color: #A75F78;
@@ -375,4 +375,266 @@ input, textarea {
     font-size: 12px;
     font-weight: bold;
     margin-left: 4px;
+}
+
+/* RESPONSIVE DESIGN FOR MOBILE AND TABLETS */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* Navigation */
+
+.navbar {
+    width: 100%;
+    padding: 15px 4%;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* Hero Section */
+
+.hero {
+    width: auto;
+    margin: 15px;
+    padding: 30px 20px;
+    flex-wrap: wrap;
+}
+
+.hero-content,
+.hero-image {
+    min-width: 0;
+    width: 100%;
+}
+
+.hero-content h1 {
+    font-size: clamp(26px, 6vw, 42px);
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    max-height: 280px;
+    object-fit: cover;
+}
+
+/* Food Menu */
+
+.menu {
+    width: 100%;
+    padding: 15px;
+}
+
+.food-card {
+    max-width: 100%;
+}
+
+/* Why Choose Us */
+
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.feature-card {
+    width: 100%;
+    max-width: 300px;
+}
+
+/* Cart Page */
+
+#cart-items > div {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+input,
+textarea {
+    max-width: 100%;
+}
+
+/* Mobile Screen */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .menu {
+        padding: 10px;
+    }
+
+    .food-card {
+        width: 100%;
+        margin: 10px auto;
+    }
+
+    .food-card img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .why-us {
+        padding: 30px 15px;
+    }
+
+    .feature-card {
+        width: 100%;
+    }
+
+    button {
+        max-width: 100%;
+    }
+}
+
+/* MARYAM'S YUM HUB - MATCHA CREAM THEME */
+
+body {
+    background-color: #F4F5E9;
+    color: #53634A;
+}
+
+/* Headings */
+
+h1, h2, h3 {
+    color: #53634A;
+}
+
+/* Navigation */
+
+.navbar {
+    background-color: #E8EDDA;
+    border-bottom: 1px solid #DCE5C4;
+}
+
+.navbar h2 {
+    color: #53634A;
+}
+
+.nav-links a {
+    color: #657B58;
+}
+
+.nav-links a:hover {
+    color: #91A879;
+}
+
+/* Hero Section */
+
+.hero {
+    background: linear-gradient(135deg, #E8EDDA, #F4F5E9);
+}
+
+.welcome {
+    color: #849B6D;
+}
+
+.hero-content h1 {
+    color: #53634A;
+}
+
+.hero-description {
+    color: #718064;
+}
+
+.special-price {
+    color: #718D5D;
+}
+
+/* Buttons */
+
+button {
+    background-color: #B8C99A;
+    color: #35452F;
+}
+
+button:hover {
+    background-color: #A5B887;
+}
+
+/* Food Cards */
+
+.food-card {
+    background-color: #FFFFFF;
+    border: 1px solid #DCE5C4;
+    box-shadow: 0 4px 15px rgba(83, 99, 74, 0.10);
+}
+
+/* Why Choose Us */
+
+.why-us {
+    background-color: #E8EDDA;
+}
+
+.why-us h2,
+.feature-card h3 {
+    color: #53634A;
+}
+
+.why-subtitle,
+.feature-card p {
+    color: #718064;
+}
+
+.feature-card {
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 15px rgba(83, 99, 74, 0.10);
+}
+
+/* Cart Counter */
+
+#cart-count {
+    background-color: #718D5D;
+    color: white;
+}
+
+/* Input Fields */
+
+input, textarea {
+    border: 1px solid #C9D7B3;
+    background-color: #FFFFFF;
+    color: #53634A;
+}
+
+/* Cart Page */
+
+#cart-items {
+    color: #53634A;
 }
