@@ -1,49 +1,96 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Shopping Cart</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maryam's Yum Hub - Shopping Cart</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>My Shopping Cart</h1>
+    <h1>My Shopping Cart ♡</h1>
 
     <div id="cart-items"></div>
 
-<h2 id="total">Total: Rs. 0</h2><h2>Customer Details</h2>
+    <h2 id="total">Total: Rs. 0</h2>
 
-<div class="customer-details">
+    <h2>Customer Details</h2>
 
-    <label>Full Name:</label>
-    <input type="text" id="customerName"
-           placeholder="Enter your name">
+    <div class="customer-details">
 
-    <br><br>
+        <label>Full Name:</label>
+        <input type="text" id="customerName"
+               placeholder="Enter your name">
 
-    <label>Phone Number:</label>
-    <input type="tel" id="customerPhone"
-           placeholder="Enter your phone number">
+        <br><br>
 
-    <br><br>
+        <label>Phone Number:</label>
+        <input type="tel" id="customerPhone"
+               placeholder="Enter your phone number">
 
-    <label>Delivery Address:</label>
-    <textarea id="customerAddress"
-              placeholder="Enter your address"></textarea>
+        <br><br>
 
-</div>
+        <label>Delivery Address:</label>
+        <textarea id="customerAddress"
+                  placeholder="Enter your address"></textarea>
 
+    </div>
 
-<button onclick="placeOrder()">Place Order</button>
-
-<button onclick="window.location.href='index.html'">
-    Back to Menu
-</button>
-
-    <button onclick="placeOrder()">Place Order</button>
+    <button onclick="placeOrder()">Place Order ♡</button>
 
     <button onclick="window.location.href='index.html'">
         Back to Menu
     </button>
+
+
+    <!-- BEAUTIFUL ORDER CONFIRMATION -->
+
+    <div id="order-success" class="success-overlay">
+
+        <div class="success-box">
+
+            <h2>Maryam's Yum Hub ♡</h2>
+
+            <div class="success-icon">✓</div>
+
+            <h2>Order Confirmed!</h2>
+
+            <p class="success-description">
+                Thank you for choosing us!
+            </p>
+
+            <div class="success-details">
+
+                <h3>Customer Details</h3>
+
+                <p id="confirm-name"></p>
+                <p id="confirm-phone"></p>
+                <p id="confirm-address"></p>
+
+            </div>
+
+            <div class="success-details">
+
+                <h3>Your Order</h3>
+
+                <div id="confirm-items"></div>
+
+                <p id="confirm-total"></p>
+
+            </div>
+
+            <p class="success-message">
+                Your delicious food is being prepared with love! ♡
+            </p>
+
+            <button onclick="window.location.href='index.html'">
+                Back to Home ♡
+            </button>
+
+        </div>
+
+    </div>
 
     <script src="script.js"></script>
 

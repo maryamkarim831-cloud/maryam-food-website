@@ -774,3 +774,173 @@ input, textarea {
     }
 
 }
+
+/* PROFESSIONAL FOOTER */
+
+.footer {
+    background-color: #53634A;
+    color: white;
+    padding: 40px 6% 15px;
+    margin-top: 40px;
+    text-align: left;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+}
+
+.footer-section h2 {
+    color: #F4F5E9;
+    font-size: 22px;
+    margin: 0 0 15px;
+}
+
+.footer-section h3 {
+    color: #DCE5C4;
+    font-size: 17px;
+    margin: 0 0 15px;
+}
+
+.footer-section p {
+    color: #E1E9D4;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 6px 0;
+}
+
+.footer-section a {
+    display: block;
+    color: #E1E9D4;
+    text-decoration: none;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.footer-section a:hover {
+    color: #B8C99A;
+}
+
+.footer-bottom {
+    border-top: 1px solid #849B6D;
+    margin-top: 30px;
+    padding-top: 15px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #E1E9D4;
+    font-size: 12px;
+    margin: 7px;
+}
+
+/* FOOTER FOR MOBILE */
+
+@media (max-width: 600px) {
+    .footer {
+        padding: 30px 20px 15px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .footer-section {
+        text-align: center;
+    }
+
+    .footer-section h2 {
+        font-size: 21px;
+    }
+
+    .footer-bottom p {
+        font-size: 11px;
+    }
+}
+
+/* BEAUTIFUL ORDER CONFIRMATION POPUP */
+
+.success-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(35, 50, 30, 0.65);
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    z-index: 9999;
+}
+
+.success-box {
+    background: #F4F5E9;
+    width: 100%;
+    max-width: 420px;
+    padding: 35px 25px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+}
+
+.success-icon {
+    width: 75px;
+    height: 75px;
+    background: #DCE5C4;
+    color: #53634A;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    margin: 0 auto 20px;
+}
+
+.success-box h2 {
+    color: #53634A;
+    margin: 10px 0;
+    font-size: 27px;
+}
+
+.success-message {
+    color: #53634A;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.success-description {
+    color: #718064;
+    font-size: 14px;
+    margin: 15px 0;
+}
+
+.success-details {
+    background: #E8EDDA;
+    border-radius: 15px;
+    padding: 12px;
+    margin: 20px 0;
+}
+
+.success-details p {
+    color: #53634A;
+    font-size: 14px;
+    margin: 8px;
+}
+
+.success-box button {
+    width: 100%;
+    padding: 13px;
+    border-radius: 25px;
+    background: #718D5D;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .success-box {
+        padding: 28px 18px;
+    }
+
+    .success-box h2 {
+        font-size: 23px;
+    }
+}

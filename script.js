@@ -83,6 +83,8 @@ updateCartCount();
 
 document.addEventListener("DOMContentLoaded", displayCart);
 
+
+
 function placeOrder() {
     let cart = getCart();
 
@@ -100,18 +102,46 @@ function placeOrder() {
         return;
     }
 
-    alert(
-        "Order Placed Successfully!\n\n" +
-        "Customer Name: " + name + "\n" +
-        "Phone: " + phone + "\n" +
-        "Delivery Address: " + address + "\n\n" +
-        "Thank you for ordering!"
-    );
+    // Display customer details
+    document.getElementById("confirm-name").textContent =
+        "Customer Name: " + name;
 
+    document.getElementById("confirm-phone").textContent =
+        "Phone Number: " + phone;
+
+    document.getElementById("confirm-address").textContent =
+        "Delivery Address: " + address;
+
+    // Display food items
+    let itemsBox = document.getElementById("confirm-items");
+    itemsBox.innerHTML = "";
+
+    let total = 0;
+
+    cart.forEach(function(item) {
+        let itemLine = document.createElement("p");
+
+        itemLine.textContent = item.name + " - Rs. " + item.price;
+
+        itemsBox.appendChild(itemLine);
+
+        total += Number(item.price);
+    });
+
+    // Display total
+    document.getElementById("confirm-total").textContent =
+        "Total Bill: Rs. " + total;
+
+    // Show confirmation slip
+    document.getElementById("order-success").style.display = "flex";
+
+    // Clear cart after showing the details
     localStorage.removeItem("foodCart");
 
     displayCart();
+    updateCartCount();
 }
+
 function updateCartCount() {
     let cart = getCart();
 
